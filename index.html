@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Super Mario Galaxy: O Filme</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <canvas id="starfield" aria-hidden="true"></canvas>
+
+  <header class="site-floating-header" role="banner">
+    <nav class="site-floating-nav" aria-label="Navegação principal">
+      <ul class="site-floating-nav__list">
+        <li class="site-floating-nav__item site-floating-nav__item--brand">
+          <a class="site-floating-nav__link site-floating-nav__link--brand" href="#hero">SMG</a>
+        </li>
+        <li class="site-floating-nav__item">
+          <a class="site-floating-nav__link" href="#personagens">Personagens</a>
+        </li>
+        <li class="site-floating-nav__item">
+          <a class="site-floating-nav__link" href="#trailers">Trailers</a>
+        </li>
+        <li class="site-floating-nav__item">
+          <a class="site-floating-nav__link" href="#estreia">Estreia</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero-section" id="hero">
+
+    <!-- Layer 1 — planeta -->
+    <video class="hero-media hero-media--planet"
+           autoplay loop muted playsinline aria-hidden="true">
+      <source src="assets/videos/planet-3d-alpha.webm" type="video/webm">
+      <source src="assets/videos/planet-3d-min.mp4"    type="video/mp4">
+    </video>
+
+    <!-- Layer 2 — personagens -->
+    <video class="hero-media hero-media--mario"
+           autoplay loop muted playsinline aria-hidden="true">
+      <source src="assets/videos/mario-clip-alpha.webm" type="video/webm">
+      <source src="assets/videos/mario-clip-min.mp4"    type="video/mp4">
+    </video>
+
+    <video class="hero-media hero-media--yoshi"
+           autoplay loop muted playsinline aria-hidden="true">
+      <source src="assets/videos/yoshi-video-alpha.webm" type="video/webm">
+      <source src="assets/videos/yoshi-video-min.mp4"    type="video/mp4">
+    </video>
+
+    <!-- Layer 3 — lumas -->
+    <img class="hero-luma hero-luma--left"
+         src="assets/images/estrela-min.webp" alt="" aria-hidden="true">
+    <img class="hero-luma hero-luma--right"
+         src="assets/images/estrela-min.webp" alt="" aria-hidden="true">
+    <img class="hero-luma hero-luma--scroll"
+         src="assets/images/estrela-min.webp" alt="" aria-hidden="true">
+
+    <!-- Layer 4 — conteúdo central -->
+    <div class="hero-content">
+      <p class="hero-badge">NOS CINEMAS AGORA</p>
+      <h1 class="hero-title">
+        <span class="hero-title-line hero-title-line--primary">Super Mario</span>
+        <span class="hero-title-line hero-title-line--accent">Galaxy: O Filme</span>
+      </h1>
+      <p class="hero-subtitle">UMA AVENTURA ÉPICA PELO COSMOS</p>
+    </div>
+
+    <!-- Layer 5 — scroll cue -->
+    <div class="hero-scroll-cue">
+      <span class="hero-scroll-label">ROLE PARA EXPLORAR</span>
+    </div>
+
+  </section>
+
+  <!-- Marquee pós-Hero -->
+  <section class="hero-marquee-section" aria-label="Super Mario Galaxy nos cinemas">
+    <div class="hero-marquee-track" aria-hidden="true">
+      <span class="hero-marquee-item">SUPER MARIO GALAXY</span>
+      <span class="hero-marquee-sep">/</span>
+      <span class="hero-marquee-item">NOS CINEMAS</span>
+      <span class="hero-marquee-sep">/</span>
+      <span class="hero-marquee-item">UMA AVENTURA PELO COSMOS</span>
+      <span class="hero-marquee-sep">/</span>
+      <span class="hero-marquee-item">MARIO</span>
+      <span class="hero-marquee-sep">/</span>
+      <span class="hero-marquee-item">LUIGI</span>
+      <span class="hero-marquee-sep">/</span>
+      <span class="hero-marquee-item">ROSALINA</span>
+      <span class="hero-marquee-sep">/</span>
+      <!-- duplicado para loop seamless -->
+      <span class="hero-marquee-item">SUPER MARIO GALAXY</span>
+      <span class="hero-marquee-sep">/</span>
+      <span class="hero-marquee-item">NOS CINEMAS</span>
+      <span class="hero-marquee-sep">/</span>
+      <span class="hero-marquee-item">UMA AVENTURA PELO COSMOS</span>
+      <span class="hero-marquee-sep">/</span>
+      <span class="hero-marquee-item">MARIO</span>
+      <span class="hero-marquee-sep">/</span>
+      <span class="hero-marquee-item">LUIGI</span>
+      <span class="hero-marquee-sep">/</span>
+      <span class="hero-marquee-item">ROSALINA</span>
+      <span class="hero-marquee-sep">/</span>
+    </div>
+  </section>
+
+  <section id="personagens" class="characters-section">
+    <div class="characters-section__inner">
+
+      <header class="characters-section__header">
+        <p class="characters-section__eyebrow">CONHEÇA O ELENCO</p>
+        <h2 class="characters-section__title">Personagens</h2>
+        <p class="characters-section__subtitle">OS HERÓIS E VILÕES DESTA AVENTURA GALÁCTICA</p>
+      </header>
+
+      <div class="characters-section__stage">
+
+        <figure class="character character--mario">
+          <img src="assets/images/mario-original.webp" alt="Mario" loading="lazy">
+          <figcaption>Mario</figcaption>
+        </figure>
+
+        <figure class="character character--luigi">
+          <img src="assets/images/luigi.webp" alt="Luigi" loading="lazy">
+          <figcaption>Luigi</figcaption>
+        </figure>
+
+        <figure class="character character--peach">
+          <img src="assets/images/peach.webp" alt="Peach" loading="lazy">
+          <figcaption>Peach</figcaption>
+        </figure>
+
+        <figure class="character character--rosalina">
+          <img src="assets/images/rosalina.webp" alt="Rosalina" loading="lazy">
+          <figcaption>Rosalina</figcaption>
+        </figure>
+
+        <figure class="character character--yoshi">
+          <img src="assets/images/yoshi-perso.webp" alt="Yoshi" loading="lazy">
+          <figcaption>Yoshi</figcaption>
+        </figure>
+
+        <figure class="character character--bowser-jr">
+          <img src="assets/images/bowser-jr.webp" alt="Bowser Jr." loading="lazy">
+          <figcaption>Bowser Jr.</figcaption>
+        </figure>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="trailers" class="trailers-section">
+    <div class="trailers-section__inner">
+
+      <span class="trailers-section__bg-text" aria-hidden="true">OFFICIAL TRAILER</span>
+
+      <header class="trailers-section__header">
+        <p class="trailers-section__eyebrow">ASSISTA AGORA</p>
+        <h2 class="trailers-section__title">Trailers oficiais</h2>
+        <p class="trailers-section__subtitle">CLIPES DA AVENTURA NO ESPAÇO</p>
+      </header>
+
+      <div class="trailers-section__card">
+
+        <div class="trailers-section__player">
+
+          <button class="trailers-section__play" type="button" aria-label="Assistir trailer">
+            <span class="trailers-section__play-icon" aria-hidden="true">▶</span>
+          </button>
+
+          <div class="trailers-section__embed">
+            <iframe
+              src="https://www.youtube.com/embed/HRyy_FdyieU"
+              title="Super Mario Galaxy: O Filme — Trailer oficial 1"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+          </div>
+
+        </div>
+
+        <div class="trailers-section__controls">
+          <div class="trailers-section__dots" aria-hidden="true">
+            <span class="trailers-section__dot trailers-section__dot--active"></span>
+            <span class="trailers-section__dot"></span>
+          </div>
+          <button class="trailers-section__next" type="button" aria-label="Próximo trailer">
+            <span aria-hidden="true">›</span>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="estreia" class="countdown-section"
+           aria-labelledby="estreia-title"
+           data-target-date="2026-04-01">
+
+    <!-- Layer 1 — 5 lumas decorativas -->
+    <div class="countdown-section__lumas" aria-hidden="true">
+      <img class="countdown-section__luma countdown-section__luma--top-left"
+           src="assets/images/estrela-min.webp" alt="">
+      <img class="countdown-section__luma countdown-section__luma--top-right"
+           src="assets/images/estrela-min.webp" alt="">
+      <img class="countdown-section__luma countdown-section__luma--right-mid"
+           src="assets/images/estrela-min.webp" alt="">
+      <img class="countdown-section__luma countdown-section__luma--bottom-left"
+           src="assets/images/estrela-min.webp" alt="">
+      <img class="countdown-section__luma countdown-section__luma--bottom-right"
+           src="assets/images/estrela-min.webp" alt="">
+    </div>
+
+    <!-- Layer 3 — conteúdo -->
+    <div class="countdown-section__content">
+
+      <h2 id="estreia-title" class="countdown-section__headline">
+        Cada <em class="countdown-section__em--star">estrela</em> guarda uma<br>
+        história. A sua começa <em class="countdown-section__em--agora">agora.</em>
+      </h2>
+
+      <p class="countdown-section__kicker">SUPER MARIO GALAXY: O FILME</p>
+
+      <div class="countdown-section__divider" aria-hidden="true"></div>
+
+      <p class="countdown-section__label" id="countdown-label">ESTREIA NOS CINEMAS EM</p>
+
+      <div class="countdown countdown-section__counter">
+
+        <div class="countdown__unit">
+          <span class="countdown__value" data-countdown="days">00</span>
+          <span class="countdown__label">DIAS</span>
+        </div>
+
+        <span class="countdown__sep" aria-hidden="true"></span>
+
+        <div class="countdown__unit">
+          <span class="countdown__value" data-countdown="hours">00</span>
+          <span class="countdown__label">HORAS</span>
+        </div>
+
+        <span class="countdown__sep" aria-hidden="true"></span>
+
+        <div class="countdown__unit">
+          <span class="countdown__value" data-countdown="minutes">00</span>
+          <span class="countdown__label">MIN</span>
+        </div>
+
+        <span class="countdown__sep" aria-hidden="true"></span>
+
+        <div class="countdown__unit">
+          <span class="countdown__value" data-countdown="seconds">00</span>
+          <span class="countdown__label">SEG</span>
+        </div>
+
+      </div>
+
+      <p class="countdown-section__date">1 de Abril, 2026</p>
+
+      <p class="countdown-section__premiered" id="countdown-premiered" aria-live="polite">
+        ★ Já em cartaz nos cinemas ★
+      </p>
+
+    </div>
+
+    <!-- Layer 4 — rodapé -->
+    <footer class="countdown-section__footer">
+      <p class="countdown-section__movie-title">Super Mario Galaxy: O Filme</p>
+      <p class="countdown-section__legal">obrigado :)</p>
+    </footer>
+
+  </section>
+
+  <script src="js/scroll-animations.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/trailers.js"></script>
+</body>
+</html>
